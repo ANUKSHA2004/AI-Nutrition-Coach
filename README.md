@@ -134,29 +134,6 @@ AI-Nutrition-Coach/
     ├── 04_calorie_estimation.png
     └── 05_dietary_recommendations.png
 ```
-
-## 📸 Application Screenshots
-
-### 1. Home Page
-
-![Home Page](screenshots/01_home_page.png)
-
-### 2. Food Image Upload
-
-![Image Upload](screenshots/02_image_upload.png)
-
-### 3. AI Food Recognition
-
-![Food Recognition](screenshots/03_food_recognition.png)
-
-### 4. Calorie Estimation
-
-![Calorie Estimation](screenshots/04_calorie_estimation.png)
-
-### 5. Dietary Recommendations
-
-![Dietary Recommendations](screenshots/05_dietary_recommendations.png)
-
 ## 💡 Skills Covered
 
 - Generative Artificial Intelligence

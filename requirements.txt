@@ -1,0 +1,6 @@
+Flask
+ibm-watsonx-ai
+ibm-cloud-sdk-core
+Pillow
+requests
+python-dotenv
